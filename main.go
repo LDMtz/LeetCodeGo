@@ -20,6 +20,8 @@ func main() {
 		e.AddTwoNumbersExec()
 	case "3_LongestSubstringWithoutRepeatingCharacters":
 		e.LongestSubstringWithoutRepeatingCharactersExec()
+	case "4_MedianOfTwoSortedArrays":
+		e.MedianOfTwoSortedArraysExec()
 	default:
 		fmt.Printf("Script '%s' no encontrado\n", os.Args[1])
 		os.Exit(1)
