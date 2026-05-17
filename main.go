@@ -22,6 +22,8 @@ func main() {
 		e.LongestSubstringWithoutRepeatingCharactersExec()
 	case "4_MedianOfTwoSortedArrays":
 		e.MedianOfTwoSortedArraysExec()
+	case "9_PalindromeNumber":
+		e.IsPalindromeExec()
 	default:
 		fmt.Printf("Script '%s' no encontrado\n", os.Args[1])
 		os.Exit(1)
